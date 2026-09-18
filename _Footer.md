@@ -1,1 +1,1 @@
-OpsForge · DevOps/SRE training · Evidence before action · Verify every remediation
+OpsForge · Evidence before action · Minimal safe change · Verify recovery

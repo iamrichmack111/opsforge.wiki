@@ -1,6 +1,8 @@
 # Command Manual
 
-Command anatomy and operational use of kubectl, AWS CLI, Linux networking, systemd, Terraform, Ansible, PostgreSQL, and JVM tools.
+Operational command fluency and interpretation.
+
+## Product view
 
 ![Command Manual screenshot](images/command-manual.png)
 
@@ -8,23 +10,18 @@ Command anatomy and operational use of kubectl, AWS CLI, Linux networking, syste
 
 ![Command Manual architecture](diagrams/Command-Manual.svg)
 
-## What this area teaches
+## Purpose
 
-OpsForge treats production operations as a repeatable reasoning process rather than a collection of memorized commands. This area connects conceptual understanding to command construction, evidence interpretation, safe remediation, and post-change verification.
+This section connects the visible OpsForge workflow to the operational systems and reasoning patterns behind it. The diagram is intentionally scoped to this page rather than repeating a generic platform diagram.
 
-## Operating workflow
+## Operating model
 
-1. **Establish impact.** Determine what users or workloads are affected and avoid changing the system before the scope is understood.
-2. **Collect evidence.** Use the narrowest useful commands and telemetry to establish facts.
-3. **Identify the fault domain.** Separate application, compute, network, identity, data, scheduling, and dependency failures.
-4. **State a hypothesis.** Explain what evidence supports the suspected root cause.
-5. **Apply the minimum safe change.** Prefer reversible and narrowly scoped remediation.
-6. **Verify recovery.** Re-run evidence commands and confirm the original symptom is gone.
+OpsForge trains a consistent production workflow: **Impact → Evidence → Fault Domain → Hypothesis → Minimal Safe Change → Verification**. Commands are treated as evidence-gathering tools. Remediation is not considered complete until the original symptom and supporting telemetry have been checked again.
 
-## How to use this page
+## Practice guidance
 
-Start in the Academy when the topic is unfamiliar. Move to the Command Manual when syntax is the weak point. Use Mixed Incidents and Chaos Lab when you can execute individual procedures but need practice combining them under uncertainty. Review mastery afterward to identify the next weak skill.
+Use the guided material first when the system or command family is unfamiliar. Move into independent testing once you can explain both the command syntax and the evidence it should produce. For production-style practice, continue into Mixed Incidents and Chaos Lab where the root cause is not given in advance.
 
-## Related areas
+## Related documentation
 
-See the **Home**, **Architecture**, **Troubleshooting Method**, **Command Manual**, **Mixed Incidents**, and **Chaos Lab** pages for the wider operational model.
+Use the sidebar to move between Academy, AWS, Kubernetes/EKS, Linux, Command Manual, Mastery, Adaptive Review, Mixed Incidents, Chaos Lab, Airline Modernization, architecture, CI/CD, the demo pipeline, and the troubleshooting method.
